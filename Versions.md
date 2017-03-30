@@ -10,10 +10,10 @@ Versions as judged by the homepage look.
 
 ## [v3.0]
 `5b8b11b24ba1849ecd6b083865508bcad57ae840`  
-2 Aug 2016
+2 Aug 2016  
 CV in navbar
 
 ### v3.1
 `e8a6469ee3ad3dbbc5207ab76aa97b53a3998383`  
-27 Aug 2016
-share buttons
+27 Aug 2016  
+Share buttons
